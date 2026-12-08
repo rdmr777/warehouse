@@ -1,16 +1,16 @@
 {
   "source": "Банк России",
-  "effective_date": "2026-12-08",
-  "updated_at": "2026-12-07T16:56:51+00:00",
+  "effective_date": "2026-12-09",
+  "updated_at": "2026-12-08T16:39:50+00:00",
   "markup_percent": 2,
   "rates": {
     "CNY": {
-      "official_rub": "12.433",
-      "adjusted_rub": "12.68166"
+      "official_rub": "12.4939",
+      "adjusted_rub": "12.743778"
     },
     "USD": {
-      "official_rub": "83.2502",
-      "adjusted_rub": "84.915204"
+      "official_rub": "83.7995",
+      "adjusted_rub": "85.475490"
     }
   }
 }
